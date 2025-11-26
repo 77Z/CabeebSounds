@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>
+		CABEEB SOUNDS
+	</title>
+
+	<style>
+		main {
+			position: fixed;
+			display: flex;
+			top: 0;
+			left: 0;
+			width: 100%;
+			height: 100%;
+		}
+
+		main button {
+			flex-grow: 1;
+			font-size: 5vw;
+			background: black;
+			color: #fff;
+			transition: 0.1s;
+		}
+
+		main button:hover {
+			background: #111111;
+		}
+
+		main button:active {
+			background: #333333;
+		}
+	</style>
+</head>
+<body>
+	<main>
+		<button onclick="playSound()">Ka-Ching!</button>
+		<button onclick="playCoinSound()">Mario Coin</button>
+	</main>
+
+	<audio id="kaChingAudio" src="ka-ching.mp3" preload="auto"></audio>
+	<audio id="coinAudio" src="coin.mp3" preload="auto"></audio>
+	<script>
+		function playSound() {
+			const audio = document.getElementById('kaChingAudio');
+			audio.currentTime = 0;
+			audio.play();
+		}
+
+		function playCoinSound() {
+			const audio = document.getElementById("coinAudio");
+			audio.currentTime = 0;
+			audio.play();
+		}
+	</script>
+</body>
+</html>
